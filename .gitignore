@@ -1,0 +1,5 @@
+input_dicom/
+output_deid/
+*.csv
+*.json
+__pycache__/
